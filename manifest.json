@@ -1,0 +1,67 @@
+{
+  "id": "mchose-mouse",
+  "type": "device",
+  "name": "MCHOSE 迈从鼠标驱动",
+  "vendor": "mchose",
+  "category": "mouse",
+  "version": "1.0.0",
+  "sdkApiVersion": 1,
+  "minHubVersion": "1.3.0",
+  "entry": "./src/index.js",
+  "hidFilters": [
+    {
+      "vendorId": 14391,
+      "productId": 4116,
+      "usagePage": 65281
+    },
+    {
+      "vendorId": 14391,
+      "productId": 16422,
+      "usagePage": 65281
+    },
+    {
+      "vendorId": 14391,
+      "productId": 4120,
+      "usagePage": 65281
+    },
+    {
+      "vendorId": 14391,
+      "productId": 16436,
+      "usagePage": 65281
+    },
+    {
+      "vendorId": 14391,
+      "productId": 16450,
+      "usagePage": 65281
+    },
+    {
+      "vendorId": 14391,
+      "productId": 16437,
+      "usagePage": 65281
+    },
+    {
+      "vendorId": 14391,
+      "usagePage": 65281
+    }
+  ],
+  "companionFilters": [
+    {
+      "vendorId": 14391,
+      "productId": 4114,
+      "usagePage": 65280,
+      "role": "dock"
+    }
+  ],
+  "provides": [
+    "cap:profile.slot@1",
+    "cap:battery.status@1"
+  ],
+  "permissions": [
+    "webhid",
+    "storage",
+    "notify"
+  ],
+  "author": "OpenFlux Hub Community",
+  "license": "MIT",
+  "description": "OpenFlux SDK v1 flagship 8-component device extension for MCHOSE A5 V3 Ultra+ wireless mouse and MagDock companion."
+}

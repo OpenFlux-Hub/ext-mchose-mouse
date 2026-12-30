@@ -1,0 +1,35 @@
+{
+  "name": "@openflux/ext-mchose-mouse",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "OpenFlux SDK v1 flagship 8-component device extension for MCHOSE A5 V3 Ultra+ wireless mouse and MagDock companion.",
+  "license": "MIT",
+  "author": "Estrella Kuta <estrellakuta@users.noreply.github.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OpenFlux-Hub/ext-mchose-mouse.git"
+  },
+  "main": "./src/index.js",
+  "files": [
+    "manifest.json",
+    "src",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "react": ">=19.0.0",
+    "lucide-react": ">=1.0.0",
+    "@openflux/ui-kit": "^1.0.0"
+  },
+  "keywords": [
+    "openflux",
+    "openflux-extension",
+    "sdk-v1",
+    "device",
+    "mchose-mouse"
+  ],
+  "scripts": {
+    "verify": "echo \"Run via OpenFlux host: node source/tools/verify-ext.mjs <this-repo>\"",
+    "pack": "echo \"Run via OpenFlux host: node source/tools/build-afext.mjs <this-repo>\""
+  }
+}
